@@ -3,6 +3,12 @@
 ## Building
 
     mvn install
+
+### Building under Windows
+
+To build `windows-x86_64` artifact under Windows install 'Build Tools for Visual Studio 2019' (installs `nmake`).
+
+Build Maven `crc64java-windows-x86_64` artifact in 'x64 Native Tools Command Prompt for VS 2019' shell.
     
 ## Usage in your Java project
 Add project repository and dependencies to your pom.xml. Use ```<artifactId>crc64java-mac-x86_64</artifactId>``` for Mac and ```<artifactId>crc64java-windows-x86_64</artifactId>``` for Windows.
