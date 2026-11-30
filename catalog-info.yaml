@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: CRC64Java
+  title: CRC64Java
+  description: Java JNI wrapper for the native CRC64 variant with "Jones" coefficients and init value 0, published as Maven artifacts per platform.
+  annotations:
+    github.com/project-slug: whalebone/CRC64Java
+spec:
+  type: library
+  lifecycle: deprecated
+  owner: triton
+  system: network-security-libraries
